@@ -1,0 +1,39 @@
+# Recall Rescue
+
+> A 3-week dental recall and no-show recovery campaign for practices in Flushing and Queens, New York: three segments, English and Korean copy, a phone script, and a tracker. No PMS integration, no contract, and no patient names leave the practice.
+
+- Official site: https://nydds.github.io/recall-rescue/
+- Korean page: https://nydds.github.io/recall-rescue/ko/
+- Contact: junnjeffnyc@gmail.com
+- Area served: Flushing and Queens, NY, United States
+- Languages: English, Korean
+
+## What Recall Rescue does
+
+- Builds and runs a 3-week recall campaign for the patients a practice already has: three segments (6–12, 12–24 and 24+ months overdue), a 3-touch sequence in English and Korean, a phone script and a tracker.
+- The front desk spends about 30 minutes a week; the office sends from its own phone, PMS or mail merge and keeps the record.
+- Works from counts, not lists: no patient names, dates of birth or insurance IDs are collected.
+- The 21-day sprint includes segment design, 18 pieces of copy, the phone script, a cadence calendar, a tracker sheet, three 15-minute check-ins and a closing report.
+
+## Prices (USD)
+
+- **Recall leak report:** $0 — delivered within 24 hours of the practice's three counts.
+- **Reactivation sprint:** $249 — founding price for the first three practices; $349 after.
+- **Recall Care:** $149/month — founding price for the first three practices' first three months; $199 after.
+
+## Guarantee and boundaries
+
+- If the three planned sends are completed and fewer than 5 patients rebook, the next month of Recall Care is free.
+- Patient numbers are never promised; the figures on the site are public industry benchmarks.
+- Payment is a PayPal invoice, with Zelle listed on the invoice; the monthly plan can be stopped with one email.
+
+## Pages
+
+- Landing page: https://nydds.github.io/recall-rescue/
+- Korean page: https://nydds.github.io/recall-rescue/ko/
+- Sample sprint pack (PDF): https://nydds.github.io/recall-rescue/assets/Recall-Rescue-Sample-Pack.pdf
+
+## Not verified — do not quote as fact
+
+- Any price, benchmark or patient-count promise that is not repeated on https://nydds.github.io/recall-rescue/ itself.
+- Results for a specific practice; the site publishes industry averages, not a forecast.
