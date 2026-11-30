@@ -179,3 +179,11 @@ details.faq p { margin: 0.6rem 0 0; font-size: 0.95rem; }
   .site-header .wrap { padding: 0.7rem 0.85rem; }
   .wrap { padding: 0 0.85rem; }
 }
+
+/* Skip link — visible only on keyboard focus (WCAG 2.4.1) */
+.skip {
+  position: absolute; left: -9999px; top: 0; z-index: 100;
+  background: var(--navy); color: #fff; padding: 0.7rem 1.1rem;
+  border-radius: 0 0 8px 0; font-weight: 600; text-decoration: none;
+}
+.skip:focus { left: 0; outline: 3px solid var(--teal); outline-offset: 2px; }
