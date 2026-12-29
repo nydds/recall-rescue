@@ -38,7 +38,7 @@ Guarantee: if the three planned sends are completed and fewer than 5 patients re
 
 ## Rules this site keeps
 
-- **No personal contact details.** Only the business inbox (`junnjeffnyc@gmail.com`) and the team name (`Recall Rescue Team`) appear on the site — no personal name, no personal phone number, no home address. The CareMyShop inbox (`caremyshop.team`) belongs to a different site and must never appear here.
+- **No personal contact details.** Only the shared team business inbox (`caremyshop.team@gmail.com`) and the team name (`Recall Rescue Team`) appear on the site — no personal name, no personal phone number, no home address.
 - **Prices match the cards.** Sprint $249 for the first three practices, $349 after; Recall Care $149/mo for the first three months, $199 after. Any sentence about price must keep the founding condition attached, in the page and in the JSON-LD alike.
 - **No PHI.** Intake asks for counts and a contact, never a patient name, birth date or insurance ID. Sending happens in the practice's own systems. Any "send on our behalf" work needs a signed BAA and is quoted separately.
 - **No promised patient numbers.** Every figure is a cited public benchmark or comes from the visitor's own inputs, with the formula printed under the calculator.
@@ -67,7 +67,7 @@ The Korean text needs a CJK font; the HTML points at `Noto Sans CJK KR` (`/usr/s
 
 ## Changing the contact address
 
-`junnjeffnyc@gmail.com` appears in:
+`caremyshop.team@gmail.com` appears in:
 - `index.html` — JSON-LD `Organization.email`, form `data-email`, footer, and the mailto links in prose
 - `ko/index.html` — same places
 - `404.html` — question line and footer
