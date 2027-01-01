@@ -187,3 +187,23 @@ details.faq p { margin: 0.6rem 0 0; font-size: 0.95rem; }
   border-radius: 0 0 8px 0; font-weight: 600; text-decoration: none;
 }
 .skip:focus { left: 0; outline: 3px solid var(--teal); outline-offset: 2px; }
+
+/* Wave 6.5 touch-target 44px (2026-12-31) */
+.brand,.site-nav a,a.lang,nav a,.site-footer nav a{
+  display:inline-flex;align-items:center;min-height:44px;min-width:44px;
+  box-sizing:border-box;max-width:100%;overflow-wrap:anywhere
+}
+.site-nav,nav,.site-footer nav{flex-wrap:wrap}
+.site-nav .lang{min-height:44px;min-width:44px;justify-content:center}
+button,input[type="button"],input[type="submit"],input[type="reset"]{
+  min-height:44px;min-width:44px;box-sizing:border-box
+}
+input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]),
+.field input[type="number"],form.request input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]),
+select,textarea,form.request textarea{
+  min-height:44px;min-width:0;max-width:100%;box-sizing:border-box
+}
+details summary,details.faq summary{
+  min-height:44px;box-sizing:border-box;align-content:center;
+  overflow-wrap:anywhere
+}
